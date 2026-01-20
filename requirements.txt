@@ -1,0 +1,5 @@
+# Dependências do Projeto OPC UA PubSub (CPython)
+
+# Cliente MQTT (Implementação do Transporte Part 14 Anexo B)
+# Requer versão 2.0+ devido ao uso da CallbackAPIVersion.VERSION2
+paho-mqtt>=2.0.0
