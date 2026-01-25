@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Ambientes virtuais
+venv/
+env/
+.venv/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Backups temporários
+*_backup.py
+
+# Arquivos de teste/log
+*.log
+.coverage
+
+# OS
+.DS_Store
+Thumbs.db
